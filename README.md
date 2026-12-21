@@ -17,6 +17,15 @@ Built with **Python · Streamlit · Scikit-learn · TF-IDF · Logistic Regressio
 
 ---
 
+## 🖥️ Application Preview
+
+<p align="center">
+  <img src="assets/movie-review-sentiment-analysis.png"
+       alt="IMDb Sentiment Analysis Dashboard"
+       width="90%">
+</p>
+
+
 ## 📌 Project Overview
 
 **IMDb Movie Review Sentiment Analysis** is an end-to-end NLP project that predicts whether a written movie review expresses a positive or negative opinion.
